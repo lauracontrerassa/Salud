@@ -1,0 +1,112 @@
+:root {
+    --primary: #2d5a27;
+    --accent: #4caf50;
+    --bg: #f4f7f6;
+}
+
+body {
+    background: var(--bg);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Pantalla Registro */
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 350px;
+}
+
+.emoji-header { font-size: 50px; margin-bottom: 10px; }
+
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 20px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover { background: var(--accent); }
+
+/* Libro */
+.saludo { color: var(--primary); margin-bottom: 20px; }
+
+#album-salud {
+    width: 360px;
+    height: 480px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.pagina {
+    background: #fdfcf8; /* Color papel */
+    border: 1px solid #e0ddd5;
+    padding: 20px;
+}
+
+.content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid #f0ede5;
+}
+
+.portada {
+    background: var(--primary);
+    color: white;
+}
+
+.escudo { font-size: 80px; margin: 20px 0; }
+
+.sello {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    background: #f9f9f9;
+}
+
+/* Animación de estampado */
+.desbloqueado {
+    background: white;
+    border: 5px solid var(--accent);
+    color: initial;
+    animation: stamp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    box-shadow: 0 0 20px rgba(76, 175, 80, 0.3);
+}
+
+@keyframes stamp {
+    0% { transform: scale(3); opacity: 0; }
+    100% { transform: scale(1) rotate(-10deg); opacity: 1; }
+}
+
+.status { font-weight: bold; text-transform: uppercase; color: #999; }
+.desbloqueado + .status { color: var(--accent); }
+
+.controles { margin-top: 20px; text-align: center; }

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasaporte Saludable</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="registro-seccion">
+        <div class="card">
+            <div class="emoji-header">📒</div>
+            <h1>Mi Pasaporte de Salud</h1>
+            <p>Ingresa tus datos para comenzar a coleccionar sellos.</p>
+            <input type="text" id="nombre-usuario" placeholder="Tu nombre completo">
+            <button onclick="crearPerfil()">Crear Pasaporte</button>
+        </div>
+    </div>
+
+    <div id="pasaporte-seccion" style="display:none;">
+        <h2 class="saludo">Hola, <span id="display-nombre"></span> 👋</h2>
+        
+        <div id="album-salud">
+            <div class="pagina portada">
+                <div class="content">
+                    <h3>Semana de la Salud</h3>
+                    <div class="escudo">🏆</div>
+                    <p>Álbum de Logros</p>
+                    <small>Desliza para pasar las páginas</small>
+                </div>
+            </div>
+
+            <div class="pagina">
+                <div class="content">
+                    <h3>Salud Mental</h3>
+                    <div id="sello-mental" class="sello bloqueado">?</div>
+                    <p id="status-mental" class="status">Pendiente</p>
+                    <div class="decoracion">🧘</div>
+                </div>
+            </div>
+
+            <div class="pagina">
+                <div class="content">
+                    <h3>Salud Física</h3>
+                    <div id="sello-fisica" class="sello bloqueado">?</div>
+                    <p id="status-fisica" class="status">Pendiente</p>
+                    <div class="decoracion">🍎</div>
+                </div>
+            </div>
+
+            <div class="pagina">
+                <div class="content">
+                    <h3>Salud Financiera</h3>
+                    <div id="sello-financiera" class="sello bloqueado">?</div>
+                    <p id="status-financiera" class="status">Pendiente</p>
+                    <div class="decoracion">📈</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controles">
+            <p><small>Simular escaneo de stand:</small></p>
+            <button onclick="simularEscaneo('mental')">Mental</button>
+            <button onclick="simularEscaneo('fisica')">Física</button>
+            <button onclick="simularEscaneo('financiera')">Financiera</button>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
